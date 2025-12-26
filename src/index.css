@@ -1,0 +1,14 @@
+.custom-kpi-tooltip {
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  color: #333;
+  min-width: 140px;
+  pointer-events: none;
+  text-align: left;
+}
+.custom-kpi-tooltip strong {
+  color: #111;
+}
