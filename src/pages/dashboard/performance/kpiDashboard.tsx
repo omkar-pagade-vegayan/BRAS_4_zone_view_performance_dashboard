@@ -1,8 +1,8 @@
 import { Grid } from "@mui/material";
-import North from "../components/kpidashboard/north";
-import South from "../components/kpidashboard/south";
-import East from "../components/kpidashboard/east";
-import West from "../components/kpidashboard/west";
+import North from "../../../components/kpidashboard/north";
+import South from "../../../components/kpidashboard/south";
+import East from "../../../components/kpidashboard/east";
+import West from "../../../components/kpidashboard/west";
 const kpiDashboard = () => {
 
   return (
@@ -10,7 +10,7 @@ const kpiDashboard = () => {
     <Grid
       container
       spacing={"1vh"}
-      sx={{ marginTop: "6.5vh", marginLeft: "1.5vh", width: "98vw" }}
+      sx={{ marginTop: "7vh", marginLeft: "1.5vh", width: "98vw" }}
     >
       <Grid size={{ md: 6 }}>
         <North />

@@ -9,9 +9,9 @@ import {
 } from "@mui/material";
 import { useLocation } from "react-router-dom";
 
-import { useDateFilters } from "../components/kpidashboard/KpiData"; // adjust path
-import { useKpiAlarmData } from "../components/kpidashboard/KpiData";
-import DetailedKPIViewCards from "../pages/DetailedKPIViewCards";
+import { useDateFilters } from "../../../components/kpidashboard/KpiData";
+import { useKpiAlarmData } from "../../../components/kpidashboard/KpiData";
+import DetailedKPIViewCards from "./DetailedKPIViewCards";
 import { useEffect } from "react";
 
 const DetailedKPIView: React.FC = () => {

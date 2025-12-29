@@ -31,16 +31,16 @@ import RemoveIcon from "@mui/icons-material/Remove"; // for No Change
 import SwapVertIcon from "@mui/icons-material/SwapVert";
 import SearchIcon from "@mui/icons-material/Search";
 
-import { useKpiAlarmData } from "../components/kpidashboard/KpiData";
+import { useKpiAlarmData } from "../../../components/kpidashboard/KpiData";
 import type {
   SubRow,
   MainKpiRow,
   NodeSubRow,
   NodeRow,
   KpiSummaryRow,
-} from "../components/kpidashboard/KpiData";
+} from "../../../components/kpidashboard/KpiData";
 
-import { fetchKpiSummaryData } from "../components/kpidashboard/KpiData";
+import { fetchKpiSummaryData } from "../../../components/kpidashboard/KpiData";
 
 const KPI_CARDS = [
   { name: "Main KPI", icon: <MemoryIcon color="primary" /> },

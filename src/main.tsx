@@ -1,10 +1,17 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { Provider } from 'react-redux';
 import './index.css'
 import App from './App.tsx'
+import { SnackbarProvider } from './components/common/SnackbarProvider.tsx'
+import { store } from './store/store.ts';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
-  </StrictMode>,
+    <Provider store={store}>
+    <SnackbarProvider>
+      <App />
+    </SnackbarProvider>
+  </Provider>
+  </StrictMode >
 )
